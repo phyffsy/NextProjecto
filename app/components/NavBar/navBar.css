@@ -1,0 +1,28 @@
+
+nav{
+    display: flex;
+    background-color: black;
+    padding: 30px;
+    justify-content: space-around;
+    align-items: center;
+}
+
+a{
+    
+    color: white;
+}
+
+footer{
+    display: flex;
+    background-color: black;
+    padding: 30px;
+    justify-content: space-around;
+    align-items: center;
+}
+
+a{
+   
+    color: white;
+}
+
+
